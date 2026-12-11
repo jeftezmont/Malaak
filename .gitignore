@@ -1,0 +1,13 @@
+/target/
+/vendor/
+.env
+.env.*
+telegram-app
+*.p8
+*.p12
+*.certSigningRequest
+*.cer
+*.key
+*.xcarchive
+malaak.lock
+.DS_Store

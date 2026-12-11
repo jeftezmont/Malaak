@@ -1,0 +1,16 @@
+cask "malaak" do
+  version "$version"
+  sha256 "$sha256"
+
+  url "$url"
+  name "Malaak"
+  desc "Telegram client for the terminal"
+  homepage "https://github.com/jeftezmont/Malaak"
+
+  depends_on arch: :arm64
+  depends_on macos: :$macos
+
+  binary "Malaak.app/Contents/MacOS/malaak"
+
+  zap trash: "~/Library/Application Support/Malaak"
+end
