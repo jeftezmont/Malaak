@@ -10,12 +10,16 @@ Si solo tienes un minuto para responder, pulsa `Tab` para pasar de **Todos los c
 
 ## Instalación
 
-El [tap de Homebrew](https://github.com/jeftezmont/homebrew-tap) está preparado para **Mac con Apple Silicon y macOS 26 o posterior**. La primera versión está en proceso de publicación. Mientras tanto, puedes [probar la demo desde el código fuente](#compilar-desde-el-código-fuente).
+Para **Mac con Apple Silicon y macOS 26 o posterior**, instala Malaak desde el [tap de Homebrew](https://github.com/jeftezmont/homebrew-tap):
 
 ```sh
 brew install --cask jeftezmont/tap/malaak
 malaak
 ```
+
+Para actualizar, ejecuta `brew upgrade --cask jeftezmont/tap/malaak`. Los [paquetes publicados](https://github.com/jeftezmont/homebrew-tap/releases) incluyen la firma Developer ID y la notarización de Apple.
+
+### Vincular Telegram
 
 En el móvil, abre **Telegram → Ajustes → Dispositivos → Vincular dispositivo** y escanea el QR de la terminal. Si tienes verificación en dos pasos, escribe tu contraseña de Telegram en el campo oculto. Cada persona vincula su propia cuenta. El paquete de Homebrew ya incluye la configuración de la aplicación.
 
